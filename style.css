@@ -1,0 +1,89 @@
+body {
+  font-family: Overpass; background-color: #f9ebc88d;
+  color: #644536;
+  text-align: center;
+  padding: 25px
+}
+h1, h2, h3 {
+  font-family: Chivo;
+  color: #0C0A3E
+}
+
+a {
+    font-family: 'Roboto', sans-serif;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+#presentation
+{
+    margin: 40px
+}
+
+a:-webkit-any-link {
+    color: #ffffff;
+    cursor: pointer;
+}
+
+ul {
+  list-style-type: none;
+  padding: 0;
+  }
+
+li{
+  display: inline;
+}
+
+.container {
+  width: 500px;   /* Définit la largeur */
+  margin: 0 auto;
+}
+
+.list-inline > li {
+  display: inline-block;
+  padding: 0px 20px;
+}
+
+.profile-pic {
+  border-radius: 50%;
+}
+
+.text-center {
+  text-align: center;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  margin: 20px;
+  border: 1px solid lightgrey;
+}
+
+.button {
+  background-color: #6B72E1;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 4px;
+}
+
+@media (max-width: 960px) {
+  /* Pour un écran < 960px, cette classe CSS s'applique */
+  .container {
+    width: 700px;
+  }
+}
+
+@media (max-width: 720px) {
+  /* Pour un écran < 720px, cette classe CSS s'applique */
+  .container {
+    width: 500px;
+  }
+}
+
+@media (max-width: 540px) {
+  /* Pour un écran < 540px, cette classe CSS s'applique */
+  .container {
+    width: 300px;
+  }
+}
